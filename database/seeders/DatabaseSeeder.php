@@ -249,5 +249,7 @@ Staff: counter-facing appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
